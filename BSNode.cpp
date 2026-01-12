@@ -152,6 +152,11 @@ int BSNode::getDepth(const BSNode& root) const
 	return root.getCurrNodeDistFromInputNode(this);
 }
 
+void BSNode::printNodes() const
+{
+
+}
+
 
 int BSNode::getCurrNodeDistFromInputNode(const BSNode* node) const
 {
@@ -178,3 +183,6 @@ int BSNode::getCurrNodeDistFromInputNode(const BSNode* node) const
 		return (rightDist == -1) ? -1 : rightDist + 1;
 	}
 }
+
+
+
